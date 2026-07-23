@@ -1,8 +1,6 @@
 
 # Appium Cucumber Mobile Automation
 
-
-
 ## Overview
 This project automates mobile application testing for **Android platforms** using Appium, Cucumber, and TestNG. The goal is to create a robust, easy-to-maintain, and scalable test suite for mobile applications, with a primary focus on Android, while allowing for easy extension to iOS if needed.
 
